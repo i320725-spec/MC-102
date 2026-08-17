@@ -51,3 +51,35 @@ parâmetros importantes da função print
 sep: Texto usado na separação dos argumentos recebidos.
 end: Texto impresso no final da execução da função.
 '''
+
+## funções -- tipos
+int -- inteiros
+float -- numeros reais
+str -- caracteres
+bool -- true / false
+
+a função type mostra o tipo, exemplo:
+type(<argumento>)
+
+## atualizações (de variáveis) compactas
+x += y é equivalente a x = x + y
+x -= y é equivalente a x = x - y
+e assim por diante...
+
+## operadores com strings
+ordem:
+1. replicação
+2. concatenação
+ex 
+"a" + "b" * 3
+abbb
+
+## comparações numéricas
+5 != 4   (5 é diferente de 4)
+5 == 5 (5 éigual a 5)
+obs.:
+"==" compara valores 
+"=" atribui um valor
+
+ordem considerada para os caracteres do alfabeto:
+ABC...XYZabc...xyz
